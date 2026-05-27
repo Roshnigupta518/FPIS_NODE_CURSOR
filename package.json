@@ -1,0 +1,38 @@
+{
+  "name": "family-welfare-backend",
+  "version": "1.0.0",
+  "description": "REST API backend for the Government Family Welfare Program (परिवार कल्याण कार्यक्रम) mobile app.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "db:migrate": "node db/migrate.js",
+    "db:seed": "node db/seed.js"
+  },
+  "keywords": [
+    "express",
+    "sqlserver",
+    "mssql",
+    "jwt",
+    "family-welfare",
+    "rest-api"
+  ],
+  "author": "Government of India - Family Welfare Program",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mssql": "^11.0.1",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

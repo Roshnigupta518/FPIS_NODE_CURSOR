@@ -1,0 +1,22 @@
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# env
+.env
+.env.local
+
+# uploads (keep folder, ignore contents)
+uploads/*
+!uploads/.gitkeep
+
+# logs
+logs/
+*.log
+
+# OS
+.DS_Store
+
+# editors
+.vscode/
+.idea/
